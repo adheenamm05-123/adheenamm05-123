@@ -1,16 +1,42 @@
-## Hi there 👋
+# Hi 👋 I'm Adheena
 
-<!--
-**adheenamm05-123/adheenamm05-123** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 B.Sc Computer Science Graduate
 
-Here are some ideas to get you started:
+📊 Aspiring Data Analyst | AI Engineer
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I enjoy building AI applications, analyzing data, and solving real-world problems using Machine Learning and Python.
+
+## Skills
+
+- Python
+- SQL
+- Power BI
+- Machine Learning
+- NLP
+- Pandas
+- NumPy
+- Scikit-Learn
+- Streamlit
+- Git
+- GitHub
+
+## Current Focus
+
+- AI Applications
+- Retrieval-Augmented Generation (RAG)
+- Data Analytics
+- Power BI Dashboards
+
+## Featured Projects
+
+📌 AI Document Search (RAG Chatbot)
+
+📌 Hospital Emergency Dashboard
+
+📌 Student Placement Prediction
+
+
+## Contact
+
+Email:
+adheenamm05@gmail.com
