@@ -35,6 +35,9 @@ I enjoy building AI applications, analyzing data, and solving real-world problem
 
 📌 Student Placement Prediction
 
+📌Sentiment Analysis
+
+
 
 ## Contact
 
